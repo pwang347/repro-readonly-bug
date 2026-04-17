@@ -1,0 +1,324 @@
+{
+  "name": "repro-readonly-bug",
+  "displayName": "Repro Readonly Bug",
+  "description": "Test extension to reproduce updateReadonly perf issue",
+  "version": "0.0.1",
+  "publisher": "test",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onCommand:repro-readonly-bug.openAllInstructions"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "repro-readonly-bug.openAllInstructions",
+        "title": "Repro: Open All Instruction Files"
+      }
+    ],
+    "chatInstructions": [
+      {
+        "path": "./instructions/001.md"
+      },
+      {
+        "path": "./instructions/002.md"
+      },
+      {
+        "path": "./instructions/003.md"
+      },
+      {
+        "path": "./instructions/004.md"
+      },
+      {
+        "path": "./instructions/005.md"
+      },
+      {
+        "path": "./instructions/006.md"
+      },
+      {
+        "path": "./instructions/007.md"
+      },
+      {
+        "path": "./instructions/008.md"
+      },
+      {
+        "path": "./instructions/009.md"
+      },
+      {
+        "path": "./instructions/010.md"
+      },
+      {
+        "path": "./instructions/011.md"
+      },
+      {
+        "path": "./instructions/012.md"
+      },
+      {
+        "path": "./instructions/013.md"
+      },
+      {
+        "path": "./instructions/014.md"
+      },
+      {
+        "path": "./instructions/015.md"
+      },
+      {
+        "path": "./instructions/016.md"
+      },
+      {
+        "path": "./instructions/017.md"
+      },
+      {
+        "path": "./instructions/018.md"
+      },
+      {
+        "path": "./instructions/019.md"
+      },
+      {
+        "path": "./instructions/020.md"
+      },
+      {
+        "path": "./instructions/021.md"
+      },
+      {
+        "path": "./instructions/022.md"
+      },
+      {
+        "path": "./instructions/023.md"
+      },
+      {
+        "path": "./instructions/024.md"
+      },
+      {
+        "path": "./instructions/025.md"
+      },
+      {
+        "path": "./instructions/026.md"
+      },
+      {
+        "path": "./instructions/027.md"
+      },
+      {
+        "path": "./instructions/028.md"
+      },
+      {
+        "path": "./instructions/029.md"
+      },
+      {
+        "path": "./instructions/030.md"
+      },
+      {
+        "path": "./instructions/031.md"
+      },
+      {
+        "path": "./instructions/032.md"
+      },
+      {
+        "path": "./instructions/033.md"
+      },
+      {
+        "path": "./instructions/034.md"
+      },
+      {
+        "path": "./instructions/035.md"
+      },
+      {
+        "path": "./instructions/036.md"
+      },
+      {
+        "path": "./instructions/037.md"
+      },
+      {
+        "path": "./instructions/038.md"
+      },
+      {
+        "path": "./instructions/039.md"
+      },
+      {
+        "path": "./instructions/040.md"
+      },
+      {
+        "path": "./instructions/041.md"
+      },
+      {
+        "path": "./instructions/042.md"
+      },
+      {
+        "path": "./instructions/043.md"
+      },
+      {
+        "path": "./instructions/044.md"
+      },
+      {
+        "path": "./instructions/045.md"
+      },
+      {
+        "path": "./instructions/046.md"
+      },
+      {
+        "path": "./instructions/047.md"
+      },
+      {
+        "path": "./instructions/048.md"
+      },
+      {
+        "path": "./instructions/049.md"
+      },
+      {
+        "path": "./instructions/050.md"
+      },
+      {
+        "path": "./instructions/051.md"
+      },
+      {
+        "path": "./instructions/052.md"
+      },
+      {
+        "path": "./instructions/053.md"
+      },
+      {
+        "path": "./instructions/054.md"
+      },
+      {
+        "path": "./instructions/055.md"
+      },
+      {
+        "path": "./instructions/056.md"
+      },
+      {
+        "path": "./instructions/057.md"
+      },
+      {
+        "path": "./instructions/058.md"
+      },
+      {
+        "path": "./instructions/059.md"
+      },
+      {
+        "path": "./instructions/060.md"
+      },
+      {
+        "path": "./instructions/061.md"
+      },
+      {
+        "path": "./instructions/062.md"
+      },
+      {
+        "path": "./instructions/063.md"
+      },
+      {
+        "path": "./instructions/064.md"
+      },
+      {
+        "path": "./instructions/065.md"
+      },
+      {
+        "path": "./instructions/066.md"
+      },
+      {
+        "path": "./instructions/067.md"
+      },
+      {
+        "path": "./instructions/068.md"
+      },
+      {
+        "path": "./instructions/069.md"
+      },
+      {
+        "path": "./instructions/070.md"
+      },
+      {
+        "path": "./instructions/071.md"
+      },
+      {
+        "path": "./instructions/072.md"
+      },
+      {
+        "path": "./instructions/073.md"
+      },
+      {
+        "path": "./instructions/074.md"
+      },
+      {
+        "path": "./instructions/075.md"
+      },
+      {
+        "path": "./instructions/076.md"
+      },
+      {
+        "path": "./instructions/077.md"
+      },
+      {
+        "path": "./instructions/078.md"
+      },
+      {
+        "path": "./instructions/079.md"
+      },
+      {
+        "path": "./instructions/080.md"
+      },
+      {
+        "path": "./instructions/081.md"
+      },
+      {
+        "path": "./instructions/082.md"
+      },
+      {
+        "path": "./instructions/083.md"
+      },
+      {
+        "path": "./instructions/084.md"
+      },
+      {
+        "path": "./instructions/085.md"
+      },
+      {
+        "path": "./instructions/086.md"
+      },
+      {
+        "path": "./instructions/087.md"
+      },
+      {
+        "path": "./instructions/088.md"
+      },
+      {
+        "path": "./instructions/089.md"
+      },
+      {
+        "path": "./instructions/090.md"
+      },
+      {
+        "path": "./instructions/091.md"
+      },
+      {
+        "path": "./instructions/092.md"
+      },
+      {
+        "path": "./instructions/093.md"
+      },
+      {
+        "path": "./instructions/094.md"
+      },
+      {
+        "path": "./instructions/095.md"
+      },
+      {
+        "path": "./instructions/096.md"
+      },
+      {
+        "path": "./instructions/097.md"
+      },
+      {
+        "path": "./instructions/098.md"
+      },
+      {
+        "path": "./instructions/099.md"
+      },
+      {
+        "path": "./instructions/100.md"
+      }
+    ]
+  }
+}
